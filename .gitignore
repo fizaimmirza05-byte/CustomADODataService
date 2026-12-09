@@ -1,0 +1,18 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Local configuration
+appsettings.Development.json
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
